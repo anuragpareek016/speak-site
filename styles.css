@@ -1,0 +1,94 @@
+:root {
+  --bg: #141412;
+  --surface: #1b1b19;
+  --well: #0e0e0c;
+  --ink: #f3f3ef;
+  --soft: #c9c9c2;
+  --muted: #8a8a83;
+  --rule: rgba(255, 255, 255, 0.08);
+  --ivory: linear-gradient(180deg, #f8f8f5 0%, #e4e4de 100%);
+  --ivory-ink: #151513;
+}
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  background: var(--bg); color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", system-ui, sans-serif;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--soft); text-decoration: none; }
+a:hover { color: var(--ink); text-decoration: underline; }
+
+.wrap { max-width: 820px; margin: 0 auto; padding: 0 24px; }
+
+.nav { display: flex; align-items: center; justify-content: space-between; padding: 24px 0 18px; border-bottom: 1px solid var(--rule); }
+.brand { font-size: 14.5px; font-weight: 600; color: var(--ink); letter-spacing: -0.01em; }
+.nav-links { display: flex; gap: 20px; font-size: 13px; color: var(--muted); }
+
+.hero { padding: 58px 0 42px; max-width: 640px; }
+.hero h1 { font-size: clamp(32px, 5vw, 46px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.1; margin: 0 0 16px; }
+.hero p { font-size: 16px; color: var(--muted); margin: 0 0 28px; max-width: 560px; }
+.actions { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+
+.btn-primary {
+  display: inline-block; padding: 10px 20px; border-radius: 999px;
+  background: var(--ivory); color: var(--ivory-ink);
+  font-size: 13.5px; font-weight: 600; border: none; cursor: pointer;
+}
+.btn-primary:hover { text-decoration: none; opacity: 0.92; }
+.link-quiet { font-size: 13.5px; color: #a5a59e; padding: 2px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.25); }
+.link-quiet:hover { color: var(--ink); text-decoration: none; border-bottom-color: rgba(255, 255, 255, 0.6); }
+
+.proof-strip {
+  display: flex; gap: 36px; flex-wrap: wrap;
+  margin-top: 34px; padding-top: 18px;
+  border-top: 1px solid var(--rule);
+}
+.proof-strip div { display: flex; flex-direction: column; gap: 2px; }
+.proof-strip strong { font-size: 18px; font-weight: 600; color: var(--ink); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.proof-strip span { font-size: 12px; color: var(--muted); }
+
+.banner {
+  margin-top: 18px; padding: 10px 14px; border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05); color: var(--soft);
+  font-size: 12.5px; display: none;
+}
+
+.section { padding: 38px 0; border-top: 1px solid var(--rule); }
+.section h2 { font-size: 20px; font-weight: 600; letter-spacing: -0.02em; margin: 0 0 6px; }
+.section .lead { color: var(--muted); font-size: 14px; margin: 0 0 22px; }
+
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; font-size: 12px; font-weight: 500; color: var(--muted); padding: 0 8px 10px; border-bottom: 1px solid var(--rule); }
+th.c, td.c { text-align: right; width: 110px; }
+td { font-size: 13.5px; color: var(--soft); padding: 12px 8px; border-bottom: 1px solid rgba(255,255,255,0.05); }
+td.dim { color: #5f5f5a; }
+
+.price-box {
+  background: var(--surface); border-radius: 16px; padding: 24px;
+  max-width: 460px; margin-top: 10px;
+}
+.rail { display: flex; gap: 3px; background: var(--well); padding: 3.5px; border-radius: 999px; margin-bottom: 20px; }
+.rail button {
+  flex: 1; border: none; background: transparent; color: var(--muted);
+  font-size: 12.5px; font-weight: 500; padding: 8px 6px; border-radius: 999px; cursor: pointer;
+}
+.rail button.on { background: var(--ivory); color: var(--ivory-ink); font-weight: 600; }
+
+.price-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; }
+.amount { font-size: 34px; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: -0.03em; }
+.amount small { font-size: 13px; color: var(--muted); font-weight: 400; margin-left: 3px; }
+.meta { text-align: right; font-size: 12px; color: var(--muted); line-height: 1.5; }
+
+.prose { font-size: 13px; color: var(--muted); line-height: 1.6; max-width: 660px; margin-top: 20px; }
+
+.legal-doc { max-width: 680px; padding: 36px 0 64px; }
+.legal-doc h1 { font-size: 28px; font-weight: 600; margin-bottom: 6px; letter-spacing: -0.02em; }
+.legal-doc h2 { font-size: 16.5px; font-weight: 600; margin-top: 28px; color: var(--ink); }
+.legal-doc p, .legal-doc li { color: var(--soft); font-size: 14px; }
+
+footer { border-top: 1px solid var(--rule); padding: 24px 0 42px; margin-top: 24px; font-size: 12.5px; color: var(--muted); }
+.foot-row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 14px; }
+.foot-links { display: flex; gap: 18px; }
